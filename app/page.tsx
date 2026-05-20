@@ -19,33 +19,33 @@ export default function HomePage() {
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link
             href="/login"
-            className="px-6 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-400 transition font-semibold shadow-lg"
+            className="px-6 py-3 rounded-xl hover:border-2 bg-indigo-500 hover:border-yellow-200 hover:bg-indigo-400 transition font-semibold shadow-lg"
           >
             Get Started
           </Link>
 
           <Link
             href="/dashboard"
-            className="px-6 py-3 rounded-xl border border-gray-600 hover:border-indigo-400 hover:text-indigo-300 transition"
+            className="px-6 py-3 rounded-xl border border-gray-600 hover:border-yellow-200 hover:text-blue-300 transition"
           >
             Go to Dashboard
           </Link>
         </div>
 
         {/* FEATURE CARDS */}
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 ">
 
           {[
             {
-              title: "📚 Courses",
+              title: " Courses",
               desc: "Create, update and manage your enrolled courses",
             },
             {
-              title: "👤 Profile",
+              title: " Profile",
               desc: "Manage your personal academic information",
             },
             {
-              title: "🔐 Secure Login",
+              title: " Secure Login",
               desc: "JWT-based authentication with protected routes",
             },
           ].map((item, i) => (

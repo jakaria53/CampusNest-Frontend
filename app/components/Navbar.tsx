@@ -22,7 +22,7 @@ export default function Navbar() {
           <li>
             <Link
               href="/"
-              className="px-4 py-2 rounded-md text-gray-800 hover:bg-blue-400 hover:text-white transition-colors duration-200"
+              className="px-4 py-2 rounded-md text-gray-800 hover:border-2 hover:border-yellow-200  hover:bg-blue-400 hover:text-white transition-colors duration-200"
             >
               Home
             </Link>
@@ -30,7 +30,7 @@ export default function Navbar() {
           <li>
             <Link
               href="/registration"
-              className="px-4 py-2 rounded-md text-gray-800 hover:bg-blue-400 hover:text-white transition-colors duration-200"
+              className="px-4 py-2 rounded-md text-gray-800 hover:border-2 hover:border-yellow-200 hover:bg-blue-400 hover:text-white transition-colors duration-200"
             >
               Registration
             </Link>
@@ -38,7 +38,7 @@ export default function Navbar() {
           <li>
             <Link
               href="/login"
-              className="px-4 py-2 rounded-md text-gray-800 hover:bg-blue-400 hover:text-white transition-colors duration-200"
+              className="px-4 py-2 rounded-md text-gray-800 hover:border-2 hover:border-yellow-200  hover:bg-blue-400 hover:text-white transition-colors duration-200"
             >
               Login
             </Link>
@@ -46,7 +46,7 @@ export default function Navbar() {
           <li>
             <Link
               href="/profile"
-              className="px-4 py-2 rounded-md text-gray-800 hover:bg-blue-400 hover:text-white transition-colors duration-200"
+              className="px-4 py-2 rounded-md text-gray-800 hover:border-2 hover:border-yellow-200  hover:bg-blue-400 hover:text-white transition-colors duration-200"
             >
               Profile
             </Link>
@@ -54,7 +54,7 @@ export default function Navbar() {
           <li>
             <Link
               href="/dashboard"
-              className="px-4 py-2 rounded-md text-gray-800 hover:bg-blue-400 hover:text-white transition-colors duration-200"
+              className="px-4 py-2 rounded-md text-gray-800 hover:border-2 hover:border-yellow-200 hover:bg-blue-400 hover:text-white transition-colors duration-200"
             >
               Dashboard
             </Link>
