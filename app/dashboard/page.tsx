@@ -170,20 +170,20 @@ export default function DashboardPage() {
   };
 
   return (
-    <div className="p-6">
-      <h1 className="text-3xl font-bold mb-6">My Dashboard</h1>
+    <div className="p-6 py-10 min-h-screen bg-gradient-to-r from-gray-100 to-gray-200">
+      <h1 className="text-3xl font-bold mb-6 mx-17  text-black text-center">My Dashboard</h1>
       {error && <p className="text-red-500 mb-4">{error}</p>}
 
-      <div className="border p-4 rounded shadow-md bg-white">
+      <div className="border p-6 py-9 rounded shadow-md bg-white text-black">
         {!editing ? (
           <>
-            <p>
+            <p className="text-lg gap-2  w-max px-2 py-1 rounded text-center">
               <strong>Name:</strong> {student.name}
             </p>
-            <p>
+            <p className="text-lg gap-2 flex items-center  w-max px-2 py-1 rounded">
               <strong>Age:</strong> {student.age || "N/A"}
             </p>
-            <p>
+            <p className="text-lg gap-2 flex items-center  w-max px-2 py-1 rounded">
               <strong>Address:</strong> {student.address || "N/A"}
             </p>
             <div className="flex gap-2 mt-2">
@@ -212,7 +212,7 @@ export default function DashboardPage() {
               className="border px-2 py-1 rounded w-full"
               placeholder="Name"
             />
-            <input
+            <input 
               type="number"
               value={editData.age}
               onChange={(e) =>

@@ -93,7 +93,7 @@ export default function LoginPage() {
               value={formData.email}
               onChange={handleChange}
               placeholder="Enter your email"
-              className="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-300 focus:outline-none transition"
+              className="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-300 focus:outline-none transition text-black"
             />
           </div>
 
@@ -105,7 +105,7 @@ export default function LoginPage() {
               value={formData.password}
               onChange={handleChange}
               placeholder="Enter your password"
-              className="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-300 focus:outline-none transition"
+              className="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-300 focus:outline-none transition text-black"
             />
           </div>
 
@@ -119,7 +119,8 @@ export default function LoginPage() {
 
         <p className="mt-4 text-center text-sm text-gray-500">
           Don't have an account?{" "}
-          <span className="text-blue-600 hover:underline cursor-pointer">Register</span>
+          <a href="/registration" className="text-blue-600 hover:underline">Register here 
+          </a>
         </p>
       </div>
     </div>

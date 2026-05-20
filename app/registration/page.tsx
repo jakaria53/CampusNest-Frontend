@@ -79,10 +79,10 @@ const handleSubmit = async (e: React.FormEvent) => {
   };
 
   return (
-    <div className="p-4">
+    <div className="p-7 flex min-h-screen items-center justify-center bg-gradient-to-r from-gray-100 to-gray-200">
       <div className="w-full max-w-lg rounded-xl border border-gray-200 bg-white p-8 text-gray-800 shadow-2xl">
         <h2 className="mb-8 text-center text-4xl font-extrabold text-gray-900">
-          ✨ Student Registration
+           Student Registration
         </h2>
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* Name */}

@@ -1,47 +1,65 @@
 import Link from "next/link";
-import React from "react";
-
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-purple-500 via-indigo-600 to-blue-500 p-6">
-      <h1 className="text-5xl font-extrabold text-white mb-4 text-center drop-shadow-lg">
-         Welcome to My Webpage
-      </h1>
-      <p className="text-white mb-10 text-lg text-center drop-shadow-md">
-        Select an option below to get started
-      </p>
+    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white flex items-center justify-center p-6">
+      
+      <div className="w-full max-w-5xl text-center">
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-3xl">
-        <Link
-          href="/"
-          className="flex items-center justify-center gap-2 bg-white text-indigo-600 font-bold py-5 rounded-2xl shadow-lg hover:scale-105 hover:bg-indigo-600 hover:text-white transition-transform duration-300"
-        >
-          🏠 Home
-        </Link>
-        <br />
-        <Link
-          href="/login"
-          className="flex items-center justify-center gap-2 bg-white text-green-600 font-bold py-5 rounded-2xl shadow-lg hover:scale-105 hover:bg-green-600 hover:text-white transition-transform duration-300"
-        >
-          📊 Dashboard
-        </Link>
-        <br />
-        <Link
-          href="/course/101"
-          className="flex items-center justify-center gap-2 bg-white text-purple-600 font-bold py-5 rounded-2xl shadow-lg hover:scale-105 hover:bg-purple-600 hover:text-white transition-transform duration-300"
-        >
-          📚 Course
-        </Link>
-        <br />
-        <Link
-          href="/setting"
-          className="flex items-center justify-center gap-2 bg-white text-red-600 font-bold py-5 rounded-2xl shadow-lg hover:scale-105 hover:bg-red-600 hover:text-white transition-transform duration-300"
-        >
-          ⚙️ Settings
-        </Link>
+        {/* HERO */}
+        <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight">
+          Student <span className="text-indigo-400">Portal</span>
+        </h1>
+
+        <p className="mt-4 text-gray-300 text-lg md:text-xl max-w-2xl mx-auto">
+          Manage courses, profile, and academic progress in one modern dashboard.
+        </p>
+
+        {/* CTA BUTTONS */}
+        <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <Link
+            href="/login"
+            className="px-6 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-400 transition font-semibold shadow-lg"
+          >
+            Get Started
+          </Link>
+
+          <Link
+            href="/dashboard"
+            className="px-6 py-3 rounded-xl border border-gray-600 hover:border-indigo-400 hover:text-indigo-300 transition"
+          >
+            Go to Dashboard
+          </Link>
+        </div>
+
+        {/* FEATURE CARDS */}
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          {[
+            {
+              title: "📚 Courses",
+              desc: "Create, update and manage your enrolled courses",
+            },
+            {
+              title: "👤 Profile",
+              desc: "Manage your personal academic information",
+            },
+            {
+              title: "🔐 Secure Login",
+              desc: "JWT-based authentication with protected routes",
+            },
+          ].map((item, i) => (
+            <div
+              key={i}
+              className="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md hover:bg-white/10 transition"
+            >
+              <h3 className="text-xl font-semibold">{item.title}</h3>
+              <p className="text-gray-400 mt-2 text-sm">{item.desc}</p>
+            </div>
+          ))}
+        </div>
+
       </div>
     </div>
   );
 }
-
